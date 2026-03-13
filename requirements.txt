@@ -1,0 +1,10 @@
+langchain-openai
+langchain-community
+wikipedia
+pymysql
+cryptography
+sqlalchemy
+fastapi
+uvicorn
+streamlit
+requests
